@@ -1,0 +1,3 @@
+Zawartość katalogu .:
+- a.txt (Plik)
+- pod (Katalog)

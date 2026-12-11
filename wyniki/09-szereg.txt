@@ -1,0 +1,4 @@
+Suma 1 początkowych wyrazów szeregu harmonicznego to: 1.0
+Suma 2 początkowych wyrazów szeregu harmonicznego to: 1.5
+Suma 3 początkowych wyrazów szeregu harmonicznego to: 1.8333333333333333
+Suma 10 początkowych wyrazów szeregu harmonicznego to: 2.9289682539682538

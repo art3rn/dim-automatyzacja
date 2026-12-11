@@ -1,0 +1,535 @@
+[
+  {
+    "zadanie": 2,
+    "wariant": "zmienne",
+    "argumenty": [
+      "Ala",
+      "Nowak"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/02-zmienne.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 3,
+    "wariant": "petle",
+    "argumenty": [
+      "3",
+      "-1",
+      "10"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/03-petle.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 3,
+    "wariant": "join",
+    "argumenty": [
+      "--join",
+      "3",
+      "-1",
+      "10"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/03-join.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 3,
+    "wariant": "puste",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/03-puste.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 4,
+    "wariant": "srednia",
+    "argumenty": [
+      "2",
+      "3"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/04-srednia.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 4,
+    "wariant": "bledne-dane",
+    "argumenty": [
+      "abc",
+      "3"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 1,
+    "wynik": "wyniki/04-bledne-dane.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 5,
+    "wariant": "silnia",
+    "argumenty": [
+      "0",
+      "5",
+      "21"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/05-silnia.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 5,
+    "wariant": "bledne-dane",
+    "argumenty": [
+      "-1",
+      "abc",
+      "3"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 1,
+    "wynik": "wyniki/05-bledne-dane.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 6,
+    "wariant": "odczyt-i-dopisanie",
+    "argumenty": [
+      "both",
+      "example.txt",
+      "Nowa linia"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/06-odczyt-i-dopisanie.txt",
+    "pliki_wejsciowe": {
+      "example.txt": "Pierwsza linia\n"
+    },
+    "pliki_wynikowe": {
+      "example.txt": "Pierwsza linia\nNowa linia\n"
+    }
+  },
+  {
+    "zadanie": 6,
+    "wariant": "nowy-plik",
+    "argumenty": [
+      "append",
+      "nowy.txt",
+      "Zażółć gęślą jaźń"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/06-nowy-plik.txt",
+    "pliki_wejsciowe": {},
+    "pliki_wynikowe": {
+      "nowy.txt": "Zażółć gęślą jaźń\n"
+    }
+  },
+  {
+    "zadanie": 7,
+    "wariant": "nowy-katalog",
+    "argumenty": [
+      "both",
+      "nowy/podkatalog"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/07-nowy-katalog.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 7,
+    "wariant": "listowanie",
+    "argumenty": [
+      "list",
+      "."
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/07-listowanie.txt",
+    "pliki_wejsciowe": {
+      "a.txt": "a",
+      "pod/b.txt": "b"
+    }
+  },
+  {
+    "zadanie": 8,
+    "wariant": "sort-konsola",
+    "argumenty": [
+      "sort"
+    ],
+    "stdin": "gruszka, jablko, banan\n",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/08-sort-konsola.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 8,
+    "wariant": "unique-plik",
+    "argumenty": [
+      "unique",
+      "dane.txt"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/08-unique-plik.txt",
+    "pliki_wejsciowe": {
+      "dane.txt": "a, b, a, b, c"
+    }
+  },
+  {
+    "zadanie": 8,
+    "wariant": "brak-pliku",
+    "argumenty": [
+      "sort",
+      "brakujacy.txt"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 1,
+    "wynik": "wyniki/08-brak-pliku.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 9,
+    "wariant": "szereg",
+    "argumenty": [
+      "1",
+      "2",
+      "3",
+      "10"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/09-szereg.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 10,
+    "wariant": "domyslna-lodowka",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/10-domyslna-lodowka.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 10,
+    "wariant": "dodany-chleb",
+    "argumenty": [
+      "jajka",
+      "mleko",
+      "maka",
+      "ser",
+      "chleb"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/10-dodany-chleb.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 10,
+    "wariant": "wlasna-lodowka",
+    "argumenty": [
+      "jajka",
+      "ser",
+      "chleb"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/10-wlasna-lodowka.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 11,
+    "wariant": "promocje",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/11-promocje.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 12,
+    "wariant": "poczatkowe-logi",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/12-poczatkowe-logi.txt",
+    "pliki_wejsciowe": {
+      "app.log": "10:00 INFO Start aplikacji\n10:01 ERROR Brak połączenia z bazą\n10:02 WARN Wolna odpowiedź katalogu\n10:03 ERROR Brak połączenia z bazą\n10:04 ERROR Brak miejsca na dysku\n"
+    },
+    "pliki_wynikowe": {
+      "raport.txt": "2 x Brak połączenia z bazą\n1 x Brak miejsca na dysku\n"
+    }
+  },
+  {
+    "zadanie": 12,
+    "wariant": "pulapka-info",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/12-pulapka-info.txt",
+    "pliki_wejsciowe": {
+      "app.log": "10:00 INFO Start aplikacji\n10:01 ERROR Brak połączenia z bazą\n10:02 WARN Wolna odpowiedź katalogu\n10:03 ERROR Brak połączenia z bazą\n10:04 ERROR Brak miejsca na dysku\n10:05 ERROR Brak połączenia z bazą\n10:06 INFO Licznik ERROR został wyzerowany\n"
+    },
+    "pliki_wynikowe": {
+      "raport.txt": "3 x Brak połączenia z bazą\n1 x Brak miejsca na dysku\n"
+    }
+  },
+  {
+    "zadanie": 12,
+    "wariant": "bez-error",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/12-bez-error.txt",
+    "pliki_wejsciowe": {
+      "app.log": "10:06 INFO Licznik ERROR został wyzerowany\n"
+    },
+    "pliki_wynikowe": {
+      "raport.txt": "Brak błędów ERROR.\n"
+    }
+  },
+  {
+    "zadanie": 12,
+    "wariant": "pusty-plik",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/12-pusty-plik.txt",
+    "pliki_wejsciowe": {
+      "app.log": ""
+    },
+    "pliki_wynikowe": {
+      "raport.txt": "Brak błędów ERROR.\n"
+    }
+  },
+  {
+    "zadanie": 12,
+    "wariant": "brak-pliku",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/12-brak-pliku.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 13,
+    "wariant": "podstawowe",
+    "argumenty": [
+      "basic",
+      "300"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/13-podstawowe.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 13,
+    "wariant": "granica-20-procent",
+    "argumenty": [
+      "basic",
+      "240"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/13-granica-20-procent.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 13,
+    "wariant": "wzrost-20-5-procent",
+    "argumenty": [
+      "basic",
+      "241"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/13-wzrost-20-5-procent.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 13,
+    "wariant": "rozszerzenie-status",
+    "argumenty": [
+      "extended",
+      "300"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/13-rozszerzenie-status.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 13,
+    "wariant": "granica-50-ms",
+    "argumenty": [
+      "extended",
+      "250"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/13-granica-50-ms.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 14,
+    "wariant": "demo",
+    "argumenty": [
+      "--demo"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/14-demo.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 14,
+    "wariant": "licznik-zero",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/14-licznik-zero.txt",
+    "pliki_wejsciowe": {
+      "przed.json": "{\n  \"trybDemo\": true,\n  \"limitKoszyka\": 10,\n  \"waluta\": \"PLN\",\n  \"licznik\": 0\n}\n",
+      "po.json": "{\n  \"trybDemo\": false,\n  \"limitKoszyka\": 20,\n  \"jezyk\": \"pl\",\n  \"licznik\": 0\n}\n"
+    }
+  },
+  {
+    "zadanie": 14,
+    "wariant": "usuniety-licznik-zero",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/14-usuniety-licznik-zero.txt",
+    "pliki_wejsciowe": {
+      "przed.json": "{\n  \"trybDemo\": true,\n  \"limitKoszyka\": 10,\n  \"waluta\": \"PLN\",\n  \"licznik\": 0\n}\n",
+      "po.json": "{\"trybDemo\": false, \"limitKoszyka\": 20, \"jezyk\": \"pl\"}"
+    }
+  },
+  {
+    "zadanie": 14,
+    "wariant": "identyczne-inna-kolejnosc",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/14-identyczne-inna-kolejnosc.txt",
+    "pliki_wejsciowe": {
+      "przed.json": "{\"a\":false,\"b\":0}",
+      "po.json": "{\"b\":0,\"a\":false}"
+    }
+  },
+  {
+    "zadanie": 14,
+    "wariant": "brak-pliku",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/14-brak-pliku.txt",
+    "pliki_wejsciowe": {}
+  },
+  {
+    "zadanie": 15,
+    "wariant": "poczatkowe",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-poczatkowe.txt",
+    "pliki_wejsciowe": {
+      "zmiany.txt": "feat: zapisywanie koszyka na później\nfix: poprawny rabat przy zakupie dwóch produktów\ndocs: instrukcja uruchamiania projektu\nfeat: wybór paczkomatu przy zamówieniu\n"
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.0.0\n\nNowe możliwości\n- zapisywanie koszyka na później\n- wybór paczkomatu przy zamówieniu\n\nPoprawki\n- poprawny rabat przy zakupie dwóch produktów\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "nowa-kategoria-perf",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-nowa-kategoria-perf.txt",
+    "pliki_wejsciowe": {
+      "zmiany.txt": "feat: zapisywanie koszyka na później\nfix: poprawny rabat przy zakupie dwóch produktów\ndocs: instrukcja uruchamiania projektu\nfeat: wybór paczkomatu przy zamówieniu\nperf: szybsze wyszukiwanie produktów\n"
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.0.0\n\nNowe możliwości\n- zapisywanie koszyka na później\n- wybór paczkomatu przy zamówieniu\n\nPoprawki\n- poprawny rabat przy zakupie dwóch produktów\n\nSzybsze działanie\n- szybsze wyszukiwanie produktów\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "tylko-fix",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-tylko-fix.txt",
+    "pliki_wejsciowe": {
+      "zmiany.txt": "fix: poprawny rabat\n"
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.0.0\n\nPoprawki\n- poprawny rabat\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "tylko-docs",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-tylko-docs.txt",
+    "pliki_wejsciowe": {
+      "zmiany.txt": "docs: instrukcja uruchamiania projektu\n"
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.0.0\n\nBrak zmian dla użytkownika.\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "pusty-plik",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-pusty-plik.txt",
+    "pliki_wejsciowe": {
+      "zmiany.txt": ""
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.0.0\n\nBrak zmian dla użytkownika.\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "alternatywna-sciezka",
+    "argumenty": [
+      "1.2.0",
+      "zmiany-wersji-1.2.txt"
+    ],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-alternatywna-sciezka.txt",
+    "pliki_wejsciowe": {
+      "zmiany-wersji-1.2.txt": "feat: wybór paczkomatu przy zamówieniu\nfix: poprawny rabat\n"
+    },
+    "pliki_wynikowe": {
+      "opis-wydania.txt": "Wersja 1.2.0\n\nNowe możliwości\n- wybór paczkomatu przy zamówieniu\n\nPoprawki\n- poprawny rabat\n"
+    }
+  },
+  {
+    "zadanie": 15,
+    "wariant": "brak-pliku",
+    "argumenty": [],
+    "stdin": "",
+    "kod_wyjscia": 0,
+    "wynik": "wyniki/15-brak-pliku.txt",
+    "pliki_wejsciowe": {}
+  }
+]

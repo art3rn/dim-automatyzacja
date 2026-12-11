@@ -1,0 +1,19 @@
+test_02_zmienne_argumenty (__main__.Zadania) ... ok
+test_03_for_i_join_bez_koncowego_przecinka (__main__.Zadania) ... ok
+test_04_srednia_walidacja (__main__.Zadania) ... ok
+test_05_silnia_zero_duza_liczba_i_bledy (__main__.Zadania) ... ok
+test_06_odczyt_dopisanie_i_tworzenie (__main__.Zadania) ... ok
+test_07_tworzenie_i_listowanie_katalogow (__main__.Zadania) ... ok
+test_08_sort_unique_plik_i_konsola (__main__.Zadania) ... ok
+test_09_szereg_arytmetyka_i_walidacja (__main__.Zadania) ... ok
+test_10_lodowka_trzy_przypadki_i_zastapienie (__main__.Zadania) ... ok
+test_11_promocje_kolejnosc_prog_i_zero (__main__.Zadania) ... ok
+test_12_logi_dokladny_poziom_kolejnosc_i_raport (__main__.Zadania) ... ok
+test_13_progi_procentowe_i_bezwzgledne (__main__.Zadania) ... ok
+test_14_json_false_zero_null_i_kolejnosc (__main__.Zadania) ... ok
+test_15_wydanie_perf_wersja_plik_i_przypadki_puste (__main__.Zadania) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 35.171s
+
+OK

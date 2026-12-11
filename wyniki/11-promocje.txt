@@ -1,0 +1,10 @@
+Kupon bez ograniczenia dla 5: -5 zł
+Sam rabat: 80.0 zł
+Sam kupon: 90 zł
+Najpierw rabat: 70.0 zł
+Najpierw kupon: 72.0 zł
+Próg przed rabatem: 76.0 zł
+Rabat przed progiem: 88.0 zł
+Kupon dla 5: 0 zł
+Kupon dla 10: 0 zł
+Bez promocji: 100 zł

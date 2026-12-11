@@ -1,0 +1,8 @@
+.idea/
+*.iml
+.runtime/
+out/
+*.class
+__pycache__/
+.DS_Store
+.superpowers/

@@ -1,0 +1,5 @@
+DODANO jezyk: pl
+USUNIĘTO licznik: 0
+ZMIENIONO limitKoszyka: 10 -> 20
+ZMIENIONO trybDemo: true -> false
+USUNIĘTO waluta: PLN

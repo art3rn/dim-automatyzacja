@@ -1,0 +1,4 @@
+DODANO jezyk: pl
+ZMIENIONO limitKoszyka: 10 -> 20
+ZMIENIONO trybDemo: true -> false
+USUNIĘTO waluta: PLN

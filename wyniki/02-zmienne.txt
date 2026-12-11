@@ -1,0 +1,7 @@
+liczba: 1
+fLiczba: 7.1
+dLiczba: 5.2
+Tu mamy Jakiś tekst, a tu jest Inny tekst
+true
+Ala
+Nowak

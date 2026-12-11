@@ -1,0 +1,2 @@
+Katalog został utworzony: nowy/podkatalog
+Zawartość katalogu nowy/podkatalog:

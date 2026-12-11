@@ -1,0 +1,4 @@
+Zawartość pliku:
+Pierwsza linia
+
+Nowa zawartość została dodana: example.txt

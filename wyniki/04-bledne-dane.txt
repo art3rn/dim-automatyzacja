@@ -1,0 +1,1 @@
+Podano nieprawidłowe dane. Upewnij się, że oba argumenty są liczbami.

@@ -1,0 +1,2 @@
+Wprowadź dane (oddzielone przecinkami) lub ścieżkę do pliku:
+Przetworzone dane: [a, b, c]

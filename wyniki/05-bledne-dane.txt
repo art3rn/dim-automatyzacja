@@ -1,0 +1,3 @@
+Argument '-1' nie jest prawidłową nieujemną liczbą całkowitą.
+Argument 'abc' nie jest prawidłową nieujemną liczbą całkowitą.
+Silnia liczby 3 to: 6
