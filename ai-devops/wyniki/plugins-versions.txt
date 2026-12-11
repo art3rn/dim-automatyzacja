@@ -1,0 +1,10 @@
+configuration-as-code:2158.v19094c26f825
+workflow-aggregator:608.v67378e9d3db_1
+pipeline-model-definition:2.2293.v6e7193cec599
+git:5.11.1
+credentials-binding:728.v902a_273b_8947
+docker-workflow:653.v2f2c08eff0ec
+docker-commons:477.v289085a_b_6896
+nodejs:1.6.6
+job-dsl:3759.v91c1108cc4dd
+timestamper:1.32

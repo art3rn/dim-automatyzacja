@@ -1,0 +1,17 @@
+test_build_post_and_parameters (test_jenkins_manager.ClientTests) ... ok
+test_http_errors_and_no_secret_leak (test_jenkins_manager.ClientTests) ... ok
+test_no_build (test_jenkins_manager.ClientTests) ... ok
+test_recursive_list_and_encoding (test_jenkins_manager.ClientTests) ... ok
+test_running_status (test_jenkins_manager.ClientTests) ... ok
+test_csv_quotes_and_unicode_round_trip (test_python.Exercises) ... ok
+test_duplicates_accept_unhashable_items (test_python.Exercises) ... ok
+test_duplicates_keep_first_occurrence_order (test_python.Exercises) ... ok
+test_docker_already_running (test_scripts.Scripts) ... ok
+test_docker_start_on_macos (test_scripts.Scripts) ... ok
+test_powershell_backup_success_and_failure (test_scripts.Scripts) ... ok
+test_powershell_relative_dir_after_set_location (test_scripts.Scripts) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.860s
+
+OK

@@ -1,0 +1,44 @@
+pipeline {
+    agent { label 'docker-node' }
+    options {
+        skipDefaultCheckout(true)
+        timestamps()
+        timeout(time: 20, unit: 'MINUTES')
+        disableConcurrentBuilds()
+    }
+    stages {
+        stage('Checkout') { steps { checkout scm } }
+        stage('Install') {
+            steps { dir('ai-devops/demo-node') { sh 'npm install' } }
+        }
+        stage('Test') {
+            steps { dir('ai-devops/demo-node') { sh 'npm test' } }
+        }
+        stage('Build') {
+            steps { dir('ai-devops/demo-node') { sh 'npm run build' } }
+        }
+        stage('Docker Build') {
+            steps {
+                script {
+                    env.IMAGE_TAG = "ai-devops-demo:${env.BUILD_NUMBER}"
+                    dir('ai-devops/demo-node') { sh 'docker build -t "$IMAGE_TAG" .' }
+                }
+            }
+        }
+        stage('Docker Publish') {
+            when { branch 'main' }
+            steps {
+                script {
+                    if (!(env.DOCKER_NAMESPACE ==~ /[a-z0-9][a-z0-9_-]*/)) {
+                        error('Skonfiguruj trwale DOCKER_NAMESPACE w folderze lub globalnym środowisku Jenkins.')
+                    }
+                    env.PUBLISH_TAG = "${env.DOCKER_NAMESPACE}/ai-devops-demo:${env.BUILD_NUMBER}"
+                    sh 'docker tag "$IMAGE_TAG" "$PUBLISH_TAG"'
+                    docker.withRegistry('https://index.docker.io/v1/', 'dockerhub-credentials') {
+                        sh 'docker push "$PUBLISH_TAG"'
+                    }
+                }
+            }
+        }
+    }
+}

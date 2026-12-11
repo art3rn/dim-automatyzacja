@@ -1,0 +1,21 @@
+{
+  "name": "dim-ai-devops-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest --runInBand",
+    "check": "node --check task-filter.js"
+  },
+  "devDependencies": {
+    "jest": "30.2.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "jest": {
+    "testMatch": [
+      "<rootDir>/sum.test.js",
+      "<rootDir>/tests/**/*.test.js"
+    ]
+  }
+}

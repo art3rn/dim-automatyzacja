@@ -1,0 +1,9 @@
+test_docker_already_running (__main__.Scripts) ... ok
+test_docker_start_on_macos (__main__.Scripts) ... ok
+test_powershell_backup_success_and_failure (__main__.Scripts) ... ok
+test_powershell_relative_dir_after_set_location (__main__.Scripts) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.543s
+
+OK

@@ -1,0 +1,10 @@
+configuration-as-code
+workflow-aggregator
+pipeline-model-definition
+git
+credentials-binding
+docker-workflow
+docker-commons
+nodejs
+job-dsl
+timestamper

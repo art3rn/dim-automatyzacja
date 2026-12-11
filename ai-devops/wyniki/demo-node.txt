@@ -1,0 +1,17 @@
+
+> ai-devops-demo@1.0.0 test
+> node --test
+
+✔ zwraca status JSON i HTTP 200 (1.066958ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 56.266167
+
+> ai-devops-demo@1.0.0 build
+> node --check server.js
+

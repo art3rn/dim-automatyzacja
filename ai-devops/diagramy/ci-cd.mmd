@@ -1,0 +1,5 @@
+flowchart LR
+    C[Commit] --> B[Build]
+    B --> T[Test]
+    T -->|sukces| D[Deploy]
+    T -->|błąd| X[Zatrzymanie potoku]

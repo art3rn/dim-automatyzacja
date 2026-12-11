@@ -1,0 +1,8 @@
+# Wersja wymagana przez zadanie 3; Node 18 jest EOL, tylko przykład dydaktyczny.
+FROM node:18
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+EXPOSE 3000
+CMD ["npm", "start"]

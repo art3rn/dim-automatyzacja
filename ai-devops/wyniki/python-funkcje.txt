@@ -1,0 +1,8 @@
+test_csv_quotes_and_unicode_round_trip (__main__.Exercises) ... ok
+test_duplicates_accept_unhashable_items (__main__.Exercises) ... ok
+test_duplicates_keep_first_occurrence_order (__main__.Exercises) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.034s
+
+OK

@@ -1,3 +1,10 @@
+# Automatyzacja i AI DevOps
+
+- **[AI DevOps — zadania 01–31](ai-devops/README.md)**: odpowiedzi, skrypty, diagramy, szablony i wyniki testów. Zadanie 31 jest przygotowaną wiadomością, bez wysyłania.
+- **Automatyzacja — zadania 2–15**: poniższa instrukcja oraz folder zadania/.
+
+---
+
 # Automatyzacja — Groovy
 
 Rozwiązania z sekcji **Automatyzacja** kursu [DevOps i mikrousługi](https://porzuczek.pl/board/26DIMN5205/4hbgjqnad4fcnd).
